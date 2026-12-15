@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="Mukuru Flood Risk Decision System" saveDateTime="2026-12-15T00:00:00" maxCanvasDrawCoordinateDifference="0.001">
+  <homePath path="C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main"/>
+  <title>Mukuru Flood Risk Decision System</title>
+  <projectCrsAndLayers><srs nativeFormat="Wkt">EPSG:32737</srs></projectCrsAndLayers>
+  <layer-tree-group id="" name="" expanded="1" checked="Qt::Checked">
+    <customproperties/><layer-tree-layer id="adm_villages_risk_0" name="Villages — risk ranking" checked="Qt::Checked" expanded="1"><customproperties/></layer-tree-layer><layer-tree-layer id="bld_risk_scores_1" name="Buildings — risk scores" checked="Qt::Checked" expanded="1"><customproperties/></layer-tree-layer><layer-tree-layer id="trn_road_edges_access_2" name="Roads — flood flags" checked="Qt::Checked" expanded="1"><customproperties/></layer-tree-layer><layer-tree-layer id="rst_m5_hazard_index_30m_0" name="Hazard index (raster)" checked="Qt::Checked" expanded="1"><customproperties/></layer-tree-layer><layer-tree-layer id="rst_inund_scen_p10m_30m_1" name="Inundation depth +1 m (raster)" checked="Qt::Checked" expanded="1"><customproperties/></layer-tree-layer></layer-tree-group>
+  <maplayer id="adm_villages_risk_0" name="Villages — risk ranking" providerkey="ogr" type="vector">
+  <id>adm_villages_risk_0</id><datasource>C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main\data\processed\mukuru_decision_system.gpkg&#124;layername=adm_villages_risk</datasource>
+  <layeroptions><Option type="QString" name="geometryType" value="NoGeometry"/></layeroptions>
+  <flags><Identifiable/></flags></maplayer><maplayer id="bld_risk_scores_1" name="Buildings — risk scores" providerkey="ogr" type="vector">
+  <id>bld_risk_scores_1</id><datasource>C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main\data\processed\mukuru_decision_system.gpkg&#124;layername=bld_risk_scores</datasource>
+  <layeroptions><Option type="QString" name="geometryType" value="NoGeometry"/></layeroptions>
+  <flags><Identifiable/></flags></maplayer><maplayer id="trn_road_edges_access_2" name="Roads — flood flags" providerkey="ogr" type="vector">
+  <id>trn_road_edges_access_2</id><datasource>C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main\data\processed\mukuru_decision_system.gpkg&#124;layername=trn_road_edges_access</datasource>
+  <layeroptions><Option type="QString" name="geometryType" value="NoGeometry"/></layeroptions>
+  <flags><Identifiable/></flags></maplayer><maplayer id="rst_m5_hazard_index_30m_0" name="Hazard index (raster)" providerkey="gdal" type="raster">
+  <id>rst_m5_hazard_index_30m_0</id><datasource>C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main\data\processed\rasters\m5_hazard_index_30m.tif</datasource>
+  <flags><Identifiable/></flags></maplayer><maplayer id="rst_inund_scen_p10m_30m_1" name="Inundation depth +1 m (raster)" providerkey="gdal" type="raster">
+  <id>rst_inund_scen_p10m_30m_1</id><datasource>C:\Users\USER\Downloads\mukuru-flood-risk-main (1)\mukuru-flood-risk-main\data\processed\rasters\inund_scen_p10m_30m.tif</datasource>
+  <flags><Identifiable/></flags></maplayer>
+</qgis>

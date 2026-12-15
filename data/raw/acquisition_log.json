@@ -1,0 +1,194 @@
+{
+  "run_utc": "2026-12-08T03:07:49+00:00",
+  "aoi_bbox_wgs84": [
+    36.855,
+    -1.33,
+    36.905,
+    -1.3
+  ],
+  "items": {
+    "copernicus_dem": {
+      "repository": "Copernicus DEM GLO-30 (AWS Open Data, s3://copernicus-dem-30m)",
+      "source_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S02_00_E036_00_DEM/Copernicus_DSM_COG_10_S02_00_E036_00_DEM.tif",
+      "native_crs": "EPSG:4326",
+      "native_res": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "window_px": [
+        194,
+        122
+      ],
+      "bytes": 70404,
+      "file": "cop_dem_glo30.tif",
+      "sha256": "0b3905c28f08a49cef62f01f3cb62736ddbb501cb209a303070e226f5b0c0b42"
+    },
+    "esa_worldcover": {
+      "repository": "ESA WorldCover 10 m 2021 v200 (AWS Open Data, s3://esa-worldcover)",
+      "source_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S03E036_Map.tif",
+      "native_crs": "EPSG:4326",
+      "native_res": [
+        8.333333333333333e-05,
+        8.333333333333333e-05
+      ],
+      "window_px": [
+        648,
+        408
+      ],
+      "bytes": 23206,
+      "file": "esa_worldcover_2021.tif",
+      "sha256": "5651d5286325a564ea11d4cec35c9eaa7b2c24dc29f81bb689fd32a99b86dd02"
+    },
+    "sentinel2": {
+      "repository": "Sentinel-2 L2A COGs (Element 84 Earth Search STAC v1, AWS Open Data)",
+      "stac_endpoint": "https://earth-search.aws.element84.com/v1/search",
+      "stac_query": {
+        "collections": [
+          "sentinel-2-l2a"
+        ],
+        "bbox": [
+          36.855,
+          -1.33,
+          36.905,
+          -1.3
+        ],
+        "datetime": "2024-01-01T00:00:00Z/2025-12-31T23:59:59Z",
+        "query": {
+          "eo:cloud_cover": {
+            "lt": 5
+          },
+          "s2:nodata_pixel_percentage": {
+            "lt": 5
+          }
+        },
+        "limit": 100
+      },
+      "candidates": 14,
+      "scene_id": "S2A_37MBU_20250107_0_L2A",
+      "datetime": "2025-01-07T08:00:21.697000Z",
+      "cloud_cover_pct": 0.016473,
+      "processing_baseline": "05.11",
+      "mgrs_tile": "37MBU",
+      "bands": {
+        "blue": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/B02.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            10.0,
+            10.0
+          ],
+          "window_px": [
+            601,
+            377
+          ],
+          "bytes": 352556,
+          "file": "s2_blue.tif",
+          "scale": 0.0001,
+          "offset": 0,
+          "sha256": "30a03a4c3e2a713257e4b8b2c848afb0981e83b6f2d03180e761bde868621502",
+          "boa_offset_applied": true
+        },
+        "green": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/B03.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            10.0,
+            10.0
+          ],
+          "window_px": [
+            601,
+            377
+          ],
+          "bytes": 346414,
+          "file": "s2_green.tif",
+          "scale": 0.0001,
+          "offset": 0,
+          "sha256": "dbacf440b9447d99f198fc54cd0ba82b41520bed17934bd50f6dbc5bc3cf60bf",
+          "boa_offset_applied": true
+        },
+        "red": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/B04.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            10.0,
+            10.0
+          ],
+          "window_px": [
+            601,
+            377
+          ],
+          "bytes": 350498,
+          "file": "s2_red.tif",
+          "scale": 0.0001,
+          "offset": 0,
+          "sha256": "5785b0ed0fb89a182255b8c37e30733d34f4f53ecba580b95a584f47fb5340a4",
+          "boa_offset_applied": true
+        },
+        "nir": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/B08.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            10.0,
+            10.0
+          ],
+          "window_px": [
+            601,
+            377
+          ],
+          "bytes": 346104,
+          "file": "s2_nir.tif",
+          "scale": 0.0001,
+          "offset": 0,
+          "sha256": "ce45766e0b12f16712b27cde5a966dcb6fd239d79fefa17ef2fa72bd12461f28",
+          "boa_offset_applied": true
+        },
+        "swir16": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/B11.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            20.0,
+            20.0
+          ],
+          "window_px": [
+            301,
+            188
+          ],
+          "bytes": 92040,
+          "file": "s2_swir16.tif",
+          "scale": 0.0001,
+          "offset": 0,
+          "sha256": "d5219557be944bd5395ee1e4f276f018b0b6ff7069565454448ec57b41c7f6e5",
+          "boa_offset_applied": true
+        },
+        "scl": {
+          "source_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/M/BU/2025/1/S2A_37MBU_20250107_0_L2A/SCL.tif",
+          "native_crs": "EPSG:32737",
+          "native_res": [
+            20.0,
+            20.0
+          ],
+          "window_px": [
+            301,
+            188
+          ],
+          "bytes": 5462,
+          "file": "s2_scl.tif",
+          "scale": 1,
+          "offset": 0,
+          "sha256": "919909de8385f88d4cd8566121a04611edf327b4cc69ccb2e329af4286331fa4",
+          "boa_offset_applied": true
+        }
+      }
+    },
+    "osm_vectors": {
+      "repository": "OpenStreetMap via Overpass API (Milestone 1)",
+      "file": "osm_raw.gpkg",
+      "sha256": "8c7f2a58d17dbb98f7baeda59a1c8c039452a1246d8e414a6c0f1e8266bfe5b6"
+    },
+    "srtm_terrain_tiles": {
+      "repository": "AWS Terrain Tiles (Milestone 1)",
+      "file": "dem_wgs84.tif",
+      "sha256": "414b502ac82a8f7f657f8c9dc0f5f8aabf4c71263c3900c6b6be0e2828b3ce52"
+    }
+  }
+}

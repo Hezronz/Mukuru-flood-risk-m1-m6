@@ -1,0 +1,14 @@
+layer,model,geometry,features,crs,attributes
+aoi,vector,Polygon,1,EPSG:32737,"name,area_km2"
+river,vector,MultiLineString,1,EPSG:32737,"name,waterway,length_m"
+streams,vector,LineString,2,EPSG:32737,"osm_id,osm_type,name,waterway"
+river_corridor,vector,Polygon,1,EPSG:32737,"buffer_m,area_km2"
+villages,vector,Polygon,21,EPSG:32737,"osm_id,osm_type,name,landuse,amenity,area_ha"
+landuse,vector,Polygon,94,EPSG:32737,"osm_id,osm_type,name,landuse,amenity"
+buildings,vector,Polygon,37853,EPSG:32737,"osm_id,osm_type,name,building,amenity,surface,building:levels,area_m2,dist_river_m,in_corridor"
+roads,vector,"LineString,MultiLineString",2072,EPSG:32737,"osm_id,osm_type,name,highway,surface,length_m"
+facilities,vector,Point,414,EPSG:32737,"osm_id,osm_type,name,building,amenity"
+building_cover_pct_30m,raster,grid 187x112 @ 30 m,20944,EPSG:32737,float32 min=0.0 max=100.0 nodata=-9999.0
+dem_utm37s_30m,raster,grid 187x112 @ 30 m,20944,EPSG:32737,float32 min=1557.2 max=1676.6 nodata=-9999.0
+dist_river_m_30m,raster,grid 187x112 @ 30 m,20944,EPSG:32737,float32 min=0.0 max=2970.2 nodata=-9999.0
+slope_deg_30m,raster,grid 187x112 @ 30 m,20944,EPSG:32737,float32 min=0.0 max=36.5 nodata=-9999.0
